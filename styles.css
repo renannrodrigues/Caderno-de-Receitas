@@ -4,25 +4,29 @@
 @tailwind utilities;
 
 :root {
-  /* Warm cookbook palette */
-  --background: 35 30% 96%;
-  --foreground: 25 30% 15%;
-  --card: 35 40% 98%;
-  --card-foreground: 25 30% 15%;
-  --primary: 15 60% 50%;
-  --primary-foreground: 35 40% 98%;
-  --secondary: 35 30% 90%;
-  --secondary-foreground: 25 30% 20%;
-  --accent: 140 25% 45%;
-  --muted: 35 20% 88%;
-  --muted-foreground: 25 15% 45%;
-  --border: 35 25% 85%;
-  --page-cream: 40 35% 95%;
-  --chocolate: 25 40% 25%;
-  --gold: 40 70% 55%;
-  --sage: 140 25% 45%;
-  --sage-light: 140 20% 85%;
-  --terracotta-light: 15 50% 70%;
+  /* Vintage Italian cookbook palette */
+  --background: 35 25% 88%;
+  --foreground: 25 35% 20%;
+  --card: 35 30% 92%;
+  --card-foreground: 25 35% 20%;
+  --primary: 0 45% 45%;
+  --primary-foreground: 35 30% 92%;
+  --secondary: 35 20% 82%;
+  --secondary-foreground: 25 30% 25%;
+  --accent: 25 50% 40%;
+  --muted: 35 15% 75%;
+  --muted-foreground: 25 20% 40%;
+  --border: 25 25% 65%;
+  --page-cream: 35 28% 85%;
+  --chocolate: 25 45% 22%;
+  --gold: 40 55% 50%;
+  --sage: 80 20% 40%;
+  --sage-light: 80 15% 75%;
+  --terracotta-light: 15 40% 55%;
+  --wine: 0 45% 35%;
+  --parchment: 38 35% 88%;
+  --sepia: 30 30% 35%;
+  --olive: 75 25% 45%;
 }
 
 html {
@@ -58,6 +62,18 @@ body {
   color: hsl(var(--sage));
 }
 
+.text-wine {
+  color: hsl(var(--wine));
+}
+
+.text-olive {
+  color: hsl(var(--olive));
+}
+
+.text-sepia {
+  color: hsl(var(--sepia));
+}
+
 .bg-primary {
   background-color: hsl(var(--primary));
 }
@@ -80,6 +96,14 @@ body {
 
 .bg-page-cream {
   background-color: hsl(var(--page-cream));
+}
+
+.bg-wine {
+  background-color: hsl(var(--wine));
+}
+
+.bg-parchment {
+  background-color: hsl(var(--parchment));
 }
 
 .border-border {
@@ -148,11 +172,19 @@ body {
 
 /* Book page texture */
 .page-texture {
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  background-image: 
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 20% 30%, rgba(139, 90, 43, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 70%, rgba(139, 90, 43, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(101, 67, 33, 0.04) 0%, transparent 70%);
+  background-blend-mode: multiply, normal, normal, normal;
 }
 
 .book-page {
-  box-shadow: inset 0 0 80px rgba(139, 90, 43, 0.1);
+  box-shadow: 
+    inset 0 0 120px rgba(101, 67, 33, 0.15),
+    inset 20px 0 40px rgba(139, 90, 43, 0.1),
+    inset -20px 0 40px rgba(139, 90, 43, 0.1);
 }
 
 /* Hover effects */

@@ -42,33 +42,32 @@ class WelcomePage {
   render() {
     return `
       <div class="fixed inset-0 z-0">
-        <img src="./hero-kitchen.jpg" alt="Cozinha acolhedora" class="w-full h-full object-cover opacity-80">
-        <div class="absolute inset-0 bg-gradient-to-t from-page-cream via-page-cream/70 to-page-cream/40"></div>
+        <img src="./hero-kitchen.jpg" alt="Cozinha acolhedora" class="w-full h-full object-cover brightness-[0.35]">
       </div>
 
       <div class="relative z-10 text-center px-6 max-w-2xl mx-auto min-h-screen flex flex-col justify-center">
         <div class="animate-in" style="animation-delay: 0.2s">
-          <span class="font-body text-sm uppercase tracking-[0.3em] text-primary/80">Bem-vindo ao meu</span>
+          <span class="font-body text-sm uppercase tracking-[0.3em] text-white/90">Bem-vindo ao meu</span>
         </div>
 
-        <h1 class="font-display text-5xl md:text-7xl text-chocolate mt-4 mb-6 animate-in" style="animation-delay: 0.4s">
+        <h1 class="font-display text-5xl md:text-7xl text-white mt-4 mb-6 animate-in" style="animation-delay: 0.4s; text-shadow: 2px 2px 8px rgba(0,0,0,0.8)">
           Caderno de<br>
-          <span class="italic text-primary">Receitas</span>
+          <span class="italic" style="color: hsl(40, 55%, 60%); text-shadow: 2px 2px 8px rgba(0,0,0,0.8)">Receitas</span>
         </h1>
 
-        <div class="w-24 h-[2px] bg-gradient-to-r from-transparent via-primary to-transparent mx-auto mb-6 animate-in" style="animation-delay: 0.6s"></div>
+        <div class="w-24 h-[2px] bg-gradient-to-r from-transparent via-[#C9A961] to-transparent mx-auto mb-6 animate-in" style="animation-delay: 0.6s"></div>
 
-        <p class="font-body text-lg text-muted-foreground mb-10 leading-relaxed animate-in" style="animation-delay: 0.8s">
+        <p class="font-body text-lg text-white mb-10 leading-relaxed animate-in" style="animation-delay: 0.8s; text-shadow: 1px 1px 6px rgba(0,0,0,0.9)">
           Receitas feitas com amor na minha cozinha.<br>
           Risotos cremosos, massas artesanais, carnes suculentas, e muito mais.
         </p>
 
-        <button onclick="App.handleEnter()" class="group relative px-10 py-4 bg-primary text-primary-foreground font-display text-lg rounded-full shadow-lg overflow-hidden mx-auto animate-scale" style="animation-delay: 1s">
+        <button onclick="App.handleEnter()" class="group relative px-10 py-4 bg-primary text-white font-display text-lg rounded-full shadow-lg overflow-hidden mx-auto hover:bg-gold hover:scale-105 transition-all duration-300 animate-scale" style="animation-delay: 1s">
           <span class="relative z-10">Abrir o Livro</span>
         </button>
 
-        <div class="mt-12 flex items-center justify-center gap-2 text-muted-foreground animate-fade" style="animation-delay: 1.2s">
-          <span class="font-body text-sm italic">"A cozinha é o coração da casa"</span>
+        <div class="mt-12 flex items-center justify-center gap-2 animate-fade" style="animation-delay: 1.2s">
+          <span class="font-body text-sm italic text-white/90" style="text-shadow: 1px 1px 4px rgba(0,0,0,0.8)">"A cozinha é o coração da casa"</span>
         </div>
       </div>
     `;
@@ -91,7 +90,7 @@ class AboutPage {
           <div class="grid md:grid-cols-2 gap-12 items-center">
             <div class="space-y-6 animate-in" style="animation-delay: 0.2s">
               <p class="font-body text-lg text-foreground/90 leading-relaxed">
-                Marcha! Sou apaixonado por culinária desde criança, quando cozinho parece que o mundo para apenas olhando e observando a comida se tornar algo inexplicavel.
+                Marcha! Sou apaixonado por culinária desde criança, quando cozinho, sinto que eu faço o que amo.
               </p>
               <p class="font-body text-lg text-foreground/90 leading-relaxed">
                 Ao longo dos anos, fui colecionando receitas e técnicas que transformaram minha cozinha em um laboratório de sabores.

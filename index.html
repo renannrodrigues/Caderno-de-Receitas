@@ -13,34 +13,53 @@
 <body class="font-body bg-page-cream">
   <div id="app"></div>
 
+  <!-- Vintage corner ornaments SVG -->
+  <svg style="display: none;">
+    <defs>
+      <symbol id="vintage-corner" viewBox="0 0 100 100">
+        <path d="M0,0 Q30,0 40,10 Q50,20 50,40 L50,100 L40,100 L40,40 Q40,30 30,20 Q20,10 0,10 Z" fill="currentColor" opacity="0.3"/>
+        <circle cx="15" cy="15" r="3" fill="currentColor" opacity="0.4"/>
+        <circle cx="25" cy="25" r="2" fill="currentColor" opacity="0.3"/>
+      </symbol>
+    </defs>
+  </svg>
+
   <!-- Templates -->
   <template id="book-page-template">
     <div class="book-page min-h-screen w-full bg-page-cream relative overflow-hidden">
-      <!-- Decorative corners -->
-      <div class="absolute top-0 left-0 w-24 h-24 opacity-20">
-        <svg viewBox="0 0 100 100" class="w-full h-full text-primary">
-          <path d="M0 0 L100 0 L100 10 L10 10 L10 100 L0 100 Z" fill="currentColor"/>
+      <!-- Vintage decorative corners -->
+      <div class="absolute top-0 left-0 w-20 h-20 text-wine opacity-40">
+        <svg viewBox="0 0 100 100" class="w-full h-full">
+          <path d="M0,0 L100,0 L100,5 L15,5 Q5,5 5,15 L5,100 L0,100 Z" fill="currentColor"/>
+          <circle cx="25" cy="25" r="4" fill="currentColor"/>
+          <circle cx="40" cy="15" r="3" fill="currentColor" opacity="0.6"/>
         </svg>
       </div>
-      <div class="absolute top-0 right-0 w-24 h-24 opacity-20 rotate-90">
-        <svg viewBox="0 0 100 100" class="w-full h-full text-primary">
-          <path d="M0 0 L100 0 L100 10 L10 10 L10 100 L0 100 Z" fill="currentColor"/>
+      <div class="absolute top-0 right-0 w-20 h-20 text-wine opacity-40 rotate-90">
+        <svg viewBox="0 0 100 100" class="w-full h-full">
+          <path d="M0,0 L100,0 L100,5 L15,5 Q5,5 5,15 L5,100 L0,100 Z" fill="currentColor"/>
+          <circle cx="25" cy="25" r="4" fill="currentColor"/>
+          <circle cx="40" cy="15" r="3" fill="currentColor" opacity="0.6"/>
         </svg>
       </div>
-      <div class="absolute bottom-0 left-0 w-24 h-24 opacity-20 -rotate-90">
-        <svg viewBox="0 0 100 100" class="w-full h-full text-primary">
-          <path d="M0 0 L100 0 L100 10 L10 10 L10 100 L0 100 Z" fill="currentColor"/>
+      <div class="absolute bottom-0 left-0 w-20 h-20 text-wine opacity-40 -rotate-90">
+        <svg viewBox="0 0 100 100" class="w-full h-full">
+          <path d="M0,0 L100,0 L100,5 L15,5 Q5,5 5,15 L5,100 L0,100 Z" fill="currentColor"/>
+          <circle cx="25" cy="25" r="4" fill="currentColor"/>
+          <circle cx="40" cy="15" r="3" fill="currentColor" opacity="0.6"/>
         </svg>
       </div>
-      <div class="absolute bottom-0 right-0 w-24 h-24 opacity-20 rotate-180">
-        <svg viewBox="0 0 100 100" class="w-full h-full text-primary">
-          <path d="M0 0 L100 0 L100 10 L10 10 L10 100 L0 100 Z" fill="currentColor"/>
+      <div class="absolute bottom-0 right-0 w-20 h-20 text-wine opacity-40 rotate-180">
+        <svg viewBox="0 0 100 100" class="w-full h-full">
+          <path d="M0,0 L100,0 L100,5 L15,5 Q5,5 5,15 L5,100 L0,100 Z" fill="currentColor"/>
+          <circle cx="25" cy="25" r="4" fill="currentColor"/>
+          <circle cx="40" cy="15" r="3" fill="currentColor" opacity="0.6"/>
         </svg>
       </div>
       
       <div class="relative z-10 h-full page-content"></div>
       
-      <div class="absolute inset-0 pointer-events-none opacity-[0.03] page-texture"></div>
+      <div class="absolute inset-0 pointer-events-none opacity-[0.05] page-texture"></div>
     </div>
   </template>
 

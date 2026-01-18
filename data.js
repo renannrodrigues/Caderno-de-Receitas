@@ -30,6 +30,66 @@ const COOKBOOK_DATA = {
           ]
         },
         {
+  id: "caprese",
+  title: "Caprese Clássica",
+  description: "Tomate, muçarela de búfala e manjericão",
+  time: "10 min",
+  servings: "2 porções",
+  difficulty: "Fácil",
+  ingredients: ["Tomate", "Muçarela de búfala", "Manjericão", "Azeite", "Sal"],
+  steps: ["Fatie tomate e muçarela", "Intercale no prato", "Finalize com azeite e sal"]
+},
+{
+  id: "bolinho-bacalhau",
+  title: "Bolinho de Bacalhau",
+  description: "Crocante por fora e macio por dentro",
+  time: "40 min",
+  servings: "20 unidades",
+  difficulty: "Médio",
+  ingredients: ["Bacalhau", "Batata", "Ovo", "Salsa", "Sal"],
+  steps: ["Cozinhe e desfie o bacalhau", "Misture com batata", "Modele e frite"]
+},
+{
+  id: "tartar-salmao",
+  title: "Tartar de Salmão",
+  description: "Fresco e elegante",
+  time: "15 min",
+  servings: "2 porções",
+  difficulty: "Médio",
+  ingredients: ["Salmão", "Cebola roxa", "Limão", "Azeite", "Sal"],
+  steps: ["Pique o salmão", "Tempere", "Modele e sirva"]
+},
+{
+  id: "patê-azeitona",
+  title: "Patê de Azeitonas",
+  description: "Ideal para pães e torradas",
+  time: "10 min",
+  servings: "4 porções",
+  difficulty: "Fácil",
+  ingredients: ["Azeitonas", "Alho", "Azeite"],
+  steps: ["Bata tudo no processador", "Sirva gelado"]
+},
+{
+  id: "linguica-acebolada",
+  title: "Linguiça Acebolada",
+  description: "Clássico de boteco",
+  time: "20 min",
+  servings: "3 porções",
+  difficulty: "Fácil",
+  ingredients: ["Linguiça", "Cebola", "Azeite"],
+  steps: ["Frite a linguiça", "Adicione cebola", "Sirva quente"]
+},
+{
+  id: "chips-polenta",
+  title: "Chips de Polenta",
+  description: "Crocantes e sequinhos",
+  time: "30 min",
+  servings: "4 porções",
+  difficulty: "Fácil",
+  ingredients: ["Polenta pronta", "Azeite", "Sal"],
+  steps: ["Corte em fatias", "Asse até dourar"]
+},
+        {
           id: "focaccia-aperitivo",
           title: "Focaccia de Levain",
           description: "Focaccia, caponata, queijo colonial, salame e azeitonas pretas",
@@ -103,6 +163,66 @@ const COOKBOOK_DATA = {
             "Finalize com manteiga, parmesão e sal temperado"
           ]
         },
+        {
+  id: "risoto-camarao",
+  title: "Risoto de Camarão",
+  description: "Cremoso e sofisticado",
+  time: "20 min",
+  servings: "2 porções",
+  difficulty: "Médio",
+  ingredients: ["Arroz arbório", "Camarão", "Caldo", "Parmesão"],
+  steps: ["Refogue camarão", "Prepare o risoto", "Finalize com parmesão"]
+},
+{
+  id: "risoto-abobora",
+  title: "Risoto de Abóbora",
+  description: "Doce e reconfortante",
+  time: "20 min",
+  servings: "2 porções",
+  difficulty: "Médio",
+  ingredients: ["Abóbora", "Arroz", "Caldo", "Manteiga"],
+  steps: ["Cozinhe a abóbora", "Incorpore ao risoto"]
+},
+{
+  id: "risoto-gorgonzola",
+  title: "Risoto de Gorgonzola",
+  description: "Intenso e cremoso",
+  time: "15 min",
+  servings: "2 porções",
+  difficulty: "Médio",
+  ingredients: ["Arroz", "Gorgonzola", "Caldo", "Parmesão"],
+  steps: ["Prepare o arroz", "Derreta o queijo", "Finalize"]
+},
+{
+  id: "risoto-frango",
+  title: "Risoto de Frango",
+  description: "Clássico e saboroso",
+  time: "20 min",
+  servings: "2 porções",
+  difficulty: "Fácil",
+  ingredients: ["Frango", "Arroz", "Caldo"],
+  steps: ["Refogue frango", "Prepare o risoto"]
+},
+{
+  id: "risoto-beterraba",
+  title: "Risoto de Beterraba",
+  description: "Colorido e elegante",
+  time: "20 min",
+  servings: "2 porções",
+  difficulty: "Médio",
+  ingredients: ["Beterraba", "Arroz", "Caldo"],
+  steps: ["Cozinhe a beterraba", "Incorpore ao arroz"]
+},
+{
+  id: "risoto-queijos",
+  title: "Risoto de Queijos",
+  description: "Ultra cremoso",
+  time: "15 min",
+  servings: "2 porções",
+  difficulty: "Médio",
+  ingredients: ["Parmesão", "Mussarela", "Arroz"],
+  steps: ["Prepare o arroz", "Adicione os queijos"]
+},
         {
           id: "risoto-limao",
           title: "Risoto de Limão Siciliano",
@@ -183,6 +303,66 @@ const COOKBOOK_DATA = {
             "Finalize com pimenta preta"
           ]
         },
+        {
+  id: "alho-oleo",
+  title: "Espaguete Alho e Óleo",
+  description: "Simples e perfeito",
+  time: "15 min",
+  servings: "2 porções",
+  difficulty: "Fácil",
+  ingredients: ["Espaguete", "Alho", "Azeite"],
+  steps: ["Cozinhe a massa", "Doure o alho", "Misture"]
+},
+{
+  id: "bolonhesa",
+  title: "Molho Bolonhesa",
+  description: "Clássico italiano",
+  time: "40 min",
+  servings: "4 porções",
+  difficulty: "Médio",
+  ingredients: ["Carne moída", "Tomate", "Cebola"],
+  steps: ["Refogue carne", "Adicione tomate", "Cozinhe"]
+},
+{
+  id: "lasanha",
+  title: "Lasanha à Bolonhesa",
+  description: "Camadas de sabor",
+  time: "1h",
+  servings: "6 porções",
+  difficulty: "Médio",
+  ingredients: ["Massa", "Molho", "Queijo"],
+  steps: ["Monte camadas", "Asse"]
+},
+{
+  id: "pesto",
+  title: "Massa ao Pesto",
+  description: "Fresca e aromática",
+  time: "20 min",
+  servings: "2 porções",
+  difficulty: "Fácil",
+  ingredients: ["Manjericão", "Nozes", "Parmesão"],
+  steps: ["Bata o pesto", "Misture à massa"]
+},
+{
+  id: "amatriciana",
+  title: "Amatriciana",
+  description: "Tomate e guanciale",
+  time: "25 min",
+  servings: "2 porções",
+  difficulty: "Médio",
+  ingredients: ["Tomate", "Bacon", "Massa"],
+  steps: ["Prepare o molho", "Misture à massa"]
+},
+{
+  id: "ravioli",
+  title: "Ravioli de Ricota",
+  description: "Recheio delicado",
+  time: "35 min",
+  servings: "2 porções",
+  difficulty: "Difícil",
+  ingredients: ["Massa", "Ricota", "Espinafre"],
+  steps: ["Recheie", "Cozinhe", "Sirva"]
+},
         {
           id: "cacio-pepe",
           title: "Cacio e Pepe",
